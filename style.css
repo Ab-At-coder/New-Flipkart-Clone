@@ -443,3 +443,121 @@ body{
 .product-deal-box-lower-div > .product-4{
     margin-left: -10px;
 }
+
+
+/* Footer Section */
+
+
+.footer{
+    height: 355px;
+    background-color: rgb(30, 30, 30);
+    margin-top: 25px;
+}
+
+/* Footer Upper Div */
+.footer-upper-div{
+    height: 285px;
+    padding-left: 60px;
+    padding-right: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgb(87, 87, 87);
+}
+
+.footer-upper-box{
+    height: 205px;
+    width: 165px;
+}
+
+.diff-type{
+    height: 205px;
+    width: 250px;
+}
+
+.box-top-line{
+    height: 30px;
+}
+
+.box-top-line > p{
+    color: grey;
+    font-size: 0.8rem;
+}
+
+.box-bottom-line{
+    height: 175px;
+}
+
+.box-bottom-line > p{
+    height: 18px;
+    width: 165px;
+    color: white;
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+.box-bottom-line > p:hover{
+    text-decoration: underline solid;
+    cursor: pointer;
+}
+
+.type1 > p{
+    width: 250px;
+    color: rgb(226, 226, 226);
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.diff-padding{
+    padding-left: 32px;
+    border-left: 1px solid rgb(82, 82, 82);
+}
+
+/* Footer Lower Div */
+
+.footer-lower-div{
+    height: 70px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.lower-box{
+    height: 15px;
+    display: flex;
+}
+
+.lower-box-symbol{
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lower-box-symbol > i{
+    margin-right: 10px;
+    color: rgb(216, 184, 0);
+    font-size: 0.6rem;
+}
+
+.lower-box-text{
+    height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lower-box-text > a{
+    color: rgb(206, 206, 206);
+    text-decoration: none;
+    font-size: 0.8rem;
+}
+
+.copyright-symbol{
+    font-size: 0.6rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(206, 206, 206);
+    margin-right: 5px;
+}
