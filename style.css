@@ -414,9 +414,13 @@ body{
 
 .product-img{
     height: 200px;
-    width: 200px;   
+    width: 200px;
 }
 
+.product-img:hover{
+    height: 210px;
+    width: 210px;
+}
 .product-deal-line{
     margin-left: 15px;
     height: 25px;
